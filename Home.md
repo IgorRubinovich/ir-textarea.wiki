@@ -4,7 +4,7 @@ ir-textarea is a rich textarea replacement with optional plugins, based on Polym
 
 Makes use of custom elements for internal architecture, plugin architecture, and for providing super-powers to the content editor.
 
-This is work in progress, currently on its way to (alpha)[https://github.com/IgorRubinovich/ir-textarea/milestones].
+This is work in progress, currently on its way to [alpha](https://github.com/IgorRubinovich/ir-textarea/milestones).
 
 ### Docs (early)
 * [Definitions](https://github.com/IgorRubinovich/ir-textarea/wiki/Definitions)
