@@ -8,7 +8,7 @@ Makes use of custom elements for:
 *This is a work in progress, currently on its way to [alpha](https://github.com/IgorRubinovich/ir-textarea/milestones).*
 
 ### Why
-- Web publishing is very different from print. This component is for web-based, interactive content, whereas most existing web text editors think in terms of print and static content. Sure we always could embed a video, but what about something like a stock ticker or a little live-generated crossword puzzle competition among simultaneous readers of an article based off its content? (well maybe this is not the most monetizable idea but give me a better one).
+- Online publishing is very different from print. This component is for web-based, interactive content, whereas most existing web text editors think in terms of print and static content. Sure we always could embed a video, but what about something like a stock ticker or a little live-generated crossword puzzle competition among simultaneous readers of an article based off its content? (well maybe this is not the most monetizable idea but give me a better one).
 - Custom elements are *the* way to construct interfacecs
 - No need to learn a particular markup or API to develop plugins or content elements - use the standard custom elements.
 
