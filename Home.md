@@ -6,10 +6,10 @@ Makes use of custom elements for internal architecture, plugin architecture, and
 
 This is work in progress, currently on its way to (alpha)[https://github.com/IgorRubinovich/ir-textarea/milestones].
 
-### Contribute
-You are welcome to join the development, see the list of (open issues)[https://github.com/IgorRubinovich/ir-textarea/milestones] or create a new one.
-
 ### Docs (early)
 * [Definitions](https://github.com/IgorRubinovich/ir-textarea/wiki/Definitions)
 * [Architecture](https://github.com/IgorRubinovich/ir-textarea/wiki/Architecture)
+
+### Contribute
+You are welcome to join the development, see the list of (open issues)[https://github.com/IgorRubinovich/ir-textarea/milestones] or create a new one.
 
