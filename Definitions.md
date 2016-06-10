@@ -8,4 +8,4 @@ Bare node refers to a node sitting immediately under the editor
 any text node that sits in a custom element's light dom and its parent has a "contenteditable" attribute (this is open to discussion but that's how the caretNavigator would navigate into it)
 
 ### Atomic block 
-refers to <br>, <img> and other elements that can't have children (see utils.canHaveChildren)
+refers to `<br>`, `<img>` and other elements that can't have children (see utils.canHaveChildren)
