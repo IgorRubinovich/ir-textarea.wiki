@@ -8,9 +8,9 @@ This is work in progress, currently on its way to [alpha](https://github.com/Igo
 
 ### Docs (early)
 * Development
-* - [[Definitions|Definitions]]
-* - [[Architecture overview]]
-* - [[Components|Components]]
+    * [[Definitions|Definitions]]
+    * [[Architecture overview]]
+    * [[Components|Components]]
 * [[Usage||Usage]]
 
 ### Contribute
