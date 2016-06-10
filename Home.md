@@ -1,5 +1,3 @@
-Welcome to the ir-textarea wiki
-
 ir-textarea is an open-source rich textarea replacement with optional plugins, based on Polymer 1.0+.
 
 Makes use of custom elements for:
