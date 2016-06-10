@@ -6,7 +6,7 @@ Makes use of custom elements for internal architecture, plugin architecture, and
 
 This is work in progress, currently on its way to [alpha](https://github.com/IgorRubinovich/ir-textarea/milestones).
 
-### Docs (early)
+### Docs
 * Development
     * [[Definitions|Definitions]]
     * [[Architecture overview]]
