@@ -5,7 +5,7 @@ The reimplementation polyfills native [range](https://developer.mozilla.org/en-U
 
 Since extractContents is used both internally by execCommand (think about cut/copy or the steps needed to wrap a segment of a text node in `<b>`) and externally by developer using contenteditable (e.g. [[splitNode]], [[paste]]), many of the native range methods become unusable if used on dom that contains custom elements.
 
-For the given document and startPos, endPos:
+For a given document and startPos, endPos:
 <img src="https://lh3.googleusercontent.com/ptmtrck3nq_oY862NICvLQ7rfpLi-IrUF3Swoks-XqSVnDoHr6NzrgYWumS344yKozTQVrnwuJWm61LSJRr8Mi_1WLHVEIuNySKfLN_Or8sxQ3uzykh-szINbaIn-YO2Td_WLNdIgP1gyNOYtatgWs2LsKkmYmfNxCUdbJHWzjRQ5JUCis1cZjLO5cbEcKRUwWpeyA6sHu831SN6dKTddfSA1WdwITp4wrhtGB6Oxc7o74HtjEcNTWu8cHclW0GbxdZSsoFV4OhxUag6M5yS2o3Od7V0aZYuC8Rfklxr70JzQikkL6EzSUirb5sxVOYrBFzWCTSaB--q007uru8mbGIQcEw2amr54vKULqFxa2brEYysqdT82k3gUEII3gIqhEutKcw4ZchgcixP3_hj-Jbns6XE75wpxvRLP7futgj-AdXvQFRB9gaVN9p-o554sdc42hK7vdbLgl4u0kBnstBA3wcXPPVyk0x26cLii6A-KTWmiG82j36rCbEg259q08hWGUkX4xLeQLrW5SYOtOutham1KAkVeNt7UDUYzMxSlAWRtqSHhxXd-fTqmrV78a9907fqEyVQufaILTQEniRTkfUBh_k=w643-h303-no">
 
 The algoritm will run from top to bottom cloning all elements in the selection, accounting for "hanging" (incomplete block-level) selections at start and end of the provided range.
