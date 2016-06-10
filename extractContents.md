@@ -1,7 +1,7 @@
 This algorithm mimics [range.extractContents](https://developer.mozilla.org/en-US/docs/Web/API/Range/extractContents), 
 returning a copy of content and structure between two DOM positions, optionally deleting the content between them from the original.
 
-The reimplementation polyfills native [range](https://developer.mozilla.org/en-US/docs/Web/API/Range)'s lack of awareness of custom elements and shadow dom, especially when emulated/polyfilled by [Polymer](http://polymer-project.org)/[webcomponents.js](https://github.com/WebComponents/webcomponentsjs): using native extractContents will copy the shadow dom, crushing the custom element's structure and functionality and efficiently turning them into garbage.
+The reimplementation polyfills native [range](https://developer.mozilla.org/en-US/docs/Web/API/Range)'s lack of awareness of custom elements and Shadow DOM, especially when emulated/polyfilled by [Polymer](http://polymer-project.org)/[webcomponents.js](https://github.com/WebComponents/webcomponentsjs): using native extractContents will copy the Shadow DOM, crushing the custom element's structure and functionality and efficiently turning them into garbage.
 
 Since extractContents is used both internally by [execCommand](https://developer.mozilla.org/en/docs/Web/API/Document/execCommand) (think about cut/copy or the steps needed to wrap a segment of a text node in `<b>`) and externally by developer using contenteditable (e.g. [[splitNode]], [[paste]]), many of the native range methods become impossible to apply on dom that contains custom elements and/or itself sits under a custom element - which is exactly the case with ir-textarea.
 
