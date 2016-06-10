@@ -1,0 +1,9 @@
+### Block
+refers to a paragraph-level block (utils.isNonCustomContainer)
+
+### Bare node
+Bare node refers to a node sitting immediately under the editor 
+
+### Caption 
+any text node that sits in a custom element's light dom and its parent has a "contenteditable" attribute (this is open to discussion but that's how the caretNavigator would navigate into it)
+
