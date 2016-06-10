@@ -11,5 +11,5 @@ This is work in progress, currently on its way to (alpha)[https://github.com/Igo
 * [Architecture](https://github.com/IgorRubinovich/ir-textarea/wiki/Architecture)
 
 ### Contribute
-You are welcome to join the development, see the list of (open issues)[https://github.com/IgorRubinovich/ir-textarea/milestones] or create a new one.
+You are welcome to join the development, see the list of [open issues](https://github.com/IgorRubinovich/ir-textarea/milestones) or create a new one.
 
