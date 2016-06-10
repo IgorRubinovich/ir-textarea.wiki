@@ -1,2 +1,2 @@
-* [[Extract||]]
-* Wrap
+* [[extractContents||extractContents]]
+* [[wrap||wrap]]
