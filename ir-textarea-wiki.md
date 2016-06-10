@@ -7,3 +7,4 @@ A rich textarea replacement with optional plugins. Makes manipulation of custom 
 
 * [[Definitions|Definitions]]
 * [[Architecture|Architecture]]
+* [[Components|Components]]
