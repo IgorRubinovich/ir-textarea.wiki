@@ -1,4 +1,4 @@
-This is a list of terms used in documentation and issues. It *does not* currently correspond to HTML5 standard, but it would be lovely (and easy) to fix this in the future
+This is a list of terms used in documentation and issues. It *does not* currently correspond to HTML5 standard, but it would be equally lovely and easy to fix this in the future
 
 ### Block
 refers to a paragraph-level block (utils.isNonCustomContainer)
