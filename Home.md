@@ -22,6 +22,8 @@ Steps to see it in action:
     * [[Definitions|Definitions]]
     * [[Architecture overview]]
     * [[Components|Components]]
+    * [[Algorithms|Algorithms]]
+
 * [[Usage||Usage]]
 
 ### Contribute
