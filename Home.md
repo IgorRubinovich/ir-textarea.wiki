@@ -2,7 +2,10 @@ Welcome to the ir-textarea wiki
 
 ir-textarea is an open-source rich textarea replacement with optional plugins, based on Polymer 1.0+.
 
-Makes use of custom elements for internal architecture, plugin architecture, and for providing super-powers to the content editor.
+Makes use of custom elements for:
+* internal architecture 
+* plugin architecture
+* providing super-powers to the content editor - the end user.
 
 *This is a work in progress, currently on its way to [alpha](https://github.com/IgorRubinovich/ir-textarea/milestones).*
 
