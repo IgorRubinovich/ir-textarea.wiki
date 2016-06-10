@@ -4,8 +4,8 @@ ir-textarea is an open-source rich textarea replacement with optional plugins, b
 
 Makes use of custom elements for:
 * providing super-powers to the content editor - the end user
-* internal architecture 
 * plugin architecture
+* internal architecture 
 
 *This is a work in progress, currently on its way to [alpha](https://github.com/IgorRubinovich/ir-textarea/milestones).*
 
