@@ -1,4 +1,4 @@
-This algorithm mimics [range.extractContents](https://developer.mozilla.org/en-US/docs/Web/API/Range/extractContents). The reimplementation polyfills native [range](https://developer.mozilla.org/en-US/docs/Web/API/Range)'s lack of awareness of custom elements and shadow dom, especially when it's emulated/polyfilled by [Polymer](http://polymer-project.org)/[webcomponents.js](https://github.com/WebComponents/webcomponentsjs).
+This algorithm mimics [range.extractContents](https://developer.mozilla.org/en-US/docs/Web/API/Range/extractContents). The reimplementation polyfills native [range](https://developer.mozilla.org/en-US/docs/Web/API/Range)'s lack of awareness of custom elements and shadow dom, especially when emulated/polyfilled by [Polymer](http://polymer-project.org)/[webcomponents.js](https://github.com/WebComponents/webcomponentsjs).
 
 The algorithm may delete the selected content or only return a copy. 
 
