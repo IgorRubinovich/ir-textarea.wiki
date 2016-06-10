@@ -8,6 +8,7 @@ This is work in progress, currently on its way to [alpha](https://github.com/Igo
 
 ### Getting it
 Steps to see it in action:
+
 1. clone the `feat/ir-textarea-range` branch, cd into `demo` directory and run `bower install`. Bower will ask you for a choice of Polymer version, but they are _all wrong_, so pick any. 
 2. Run `bower uninstall polymer`
 3. Run `bower install polymer`, picking the latest version this time.
