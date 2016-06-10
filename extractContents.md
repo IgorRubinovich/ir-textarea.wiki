@@ -1,0 +1,11 @@
+This algorithm mimics [range.extractContents](https://developer.mozilla.org/en-US/docs/Web/API/Range/extractContents). The reimplementation polyfills native [range](https://developer.mozilla.org/en-US/docs/Web/API/Range)'s lack of awareness of custom elements and shadow dom, especially when it's emulated/polyfilled by [Polymer](http://polymer-project.org)/[webcomponents.js](https://github.com/WebComponents/webcomponentsjs).
+
+The algorithm may delete the selected content or only return a copy. 
+
+For the given document and startPos, endPos:
+<img src="https://lh3.googleusercontent.com/-s_GMqYIUP3i4hQ-nn7B5XFGoeFn2Ch-_hs_uNFy0INVost4rUJ2Ug4u2laKffLF9MD3xsZ643hcu8o_yqQK-RItdKyYa0a8_29UO5BVqwPBpGT_kZJbjnjswXHgkUXkU1Ubqb4seGzR7TaouSYJSeoeySfxZZAnsXhAD6GIJ03TK2-0DXyakK6gVBuJQ2_OF85Kp-2C_PIUU0pMEyLE9MyLeJrZcmCRZHyMLfIugOXZJlCY8W8R71UdUtGNb7p0IeLE5eiA9nDcg3OznryGyW8GdXQZg2lMiubq0jE7n06av10R-0kzBoZCzUcdPrR95IMZK9hWf0n4DgqZ_7mbPSvOOg3foHaGyEFm5gFZQnLW5cUWUaZxG1D0PaihKudbsYE8ckNkoRG8eNSR-iQgPbggXA4Imidb1VJCxrgH5aFbikTHEFNiXutHbrvHP4RxWMs_wm31RLn7fLpzJQKJImInDYMLYUo5oMnf-2evSEdw9uMXHi4zyWFnjG5b6N6lt6CPq0xmnwJRtVlVktNsUx7iF0S-csZEc8DCM4cZ8Ho9Nhwb_f_2PBeUPknzksMgnWXwkrMiCNH64xtwCyIRRYh1iIDpEpc=w643-h303-no">
+
+The algoritm will run from top to bottom cloning all elements in the selection, accounting for "hanging" (incomplete block-level) selections at start and end of the provided range.
+If passed the delete flag will remove the selection from the original.
+
+<img src="https://lh3.googleusercontent.com/w5Egp4p9D_KSGOsSC9Bk3nw5D21twpEKCIF9mu0nIDY9UWXBONWKD_aoQcpitbbJkgrfNKQER5F2YBzrgz_pIXo6p5LSLLSX1xwd96oqV6YCgijwmEWbnz4VPFA-IOILzHBN5kZYn6RFWemG98u_lChJvI1R6MSheioFvGejaoWHn6_uQe_Au_eNNuIqN59ojxg4b0v4VRNIqHdbaO7Lkt1WUIt-ChpgYOGvQCjAm2_d5r45PMjgDb-MJxF0Y8RoZIqLDu2iVCyJvbQzQbAdJoPzmbqTHE5EcdUPEkFUyTBT-B4yYZozNH_uyWVsYWatrs17lawY-z_l8co6pjQdAk7K_NY_vYQxfd49uym__ZBTbTj-1J25nVZXSZberGlTPkO5zrKSJVPdkixpG8OtFZ5iKfsG1z42v7NJ_I9oVBV1eBd-alDiNAqliyUkZuqHmSy4CBPWvLk9F1a6HK60F8wgDRKKVn7idCGJuxkfR7qkfqLfHDn5yJwAvmL-R34GJCvt4dbh6qgVifNbRSfzX9-iNmL8jP1NwiTtzeDMBj4tA4MWbtvjvwEFvdg4nz8O530ymCOgz2iQayupRNMruolO5XiWYZw=w593-h371-no">
