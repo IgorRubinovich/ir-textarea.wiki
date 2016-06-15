@@ -37,3 +37,11 @@ Now, let's add some detail to these general steps to more formally define this a
 
 **If part2 does not exist, the we simple skip the part2 steps**
 
+## Example
+Before Unwrap
+![BeforeUnwrap][BeforeUnwrap]
+After Unwrap
+![AfterUnwrap][AfterUnwrap]
+
+[BeforeUnwrap]:unwrap_before_move.png
+[AfterUnwrap]:unwrap_after_move.png
