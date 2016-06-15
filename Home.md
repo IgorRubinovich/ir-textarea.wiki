@@ -17,7 +17,7 @@ Makes use of custom elements for:
 Steps to see it in action:
 
 0. Make sure all of these are installed on your machine: the git client, nodejs and bower
-1. Clone the `feat/ir-textarea-range` branch, cd into `demo` directory and run `bower install`. Bower will ask you for a choice of Polymer version, but they are _all wrong_, so pick any. 
+1. Clone the `feat/ir-textarea-caret` branch, cd into `demo` directory and run `bower install`. Bower will ask you for a choice of Polymer version, but they are _all wrong_, so pick any. 
 2. Run `bower uninstall polymer`
 3. Run `bower install polymer`, picking the latest version this time.
 4. Serve with your favorite static server, if you don't have any ready run `npm install simple-server`, then simply `simple-server`.
