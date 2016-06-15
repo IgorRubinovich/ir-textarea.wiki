@@ -13,7 +13,7 @@ Once the COMMON WRAP is defined, we can now create the parts (part0, part1, part
 The 3 parts (part0,part1,part2) include all the leaf nodes under the COMMON WRAP. In order that we can apply the correct treatment to the selection and surrounding leaf nodes the parts are deinfed as : 
   * *part0* - all leaf nodes before (to the left of) the selection that are under the COMMON WRAP
   * *part1* - the actual selection nodes/text
-  * part2 - all leaf nodes after the selection that are in the COMMON WRAP
+  * *part2* - all leaf nodes after the selection that are in the COMMON WRAP
 
 The ancestor's list of each part are needed to perform the manipulations of the dom required to unwrap the part1 selection and maintain the existing formattin of part0 and part2.
 
@@ -33,6 +33,7 @@ Now, let's add some detail to these general steps to more formally define this a
 3. insert part1Fragment into the COMMON WRAP as a nextSibling of the part0 topmost node (the ancestor which contains all the formatting elements of part0)
 4. insert part2Fragment into COMMON WRAP as a nextSibling of part1Fragment  
 
-**If part0 does not exist because we selected everything in the COMMON WRAP, then part1Fragment is inserted as the first child of COMMONWRAP **
-** If part2 does not exist, the we simple skip the part2 steps **
+**If part0 does not exist because we selected everything in the COMMON WRAP, then part1Fragment is inserted as the first child of COMMONWRAP**
+
+**If part2 does not exist, the we simple skip the part2 steps**
 
