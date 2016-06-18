@@ -1,5 +1,57 @@
 # Unwrap/Normalize - Edge selection algorithm
 
+## Moving hanging parts of selection
+
+### sHanging colapse of all "right" parts to FCoNCC 
+
+ Consider a selection which starts at '[1' and continues beyond FCoNCC to the right.
+In this case we have a nested tree of nodes which includes a number of nodes which are not direct siblings to the selected node, but which must be found and moved if the selection is to be properly unwrapped.  
+
+		FCoNCC          -- First Clean or Non-CustomContainer
+		   |
+		  *b            -- topmost enclosing target wrap
+          | \
+		  b  <span z>
+	          |       \  \
+	          b        ... ... 
+            / | \
+          .. [1  <span x> 
+
+
+              FCoNCC		-- First Clean or Non-CustomContainer
+         		| \
+	           *b [1,<span x>,<span z>
+		        |
+                b
+                |
+		        b
+		        |
+	            ..
+ 
+Now that we have the selection an all nodes to the right of it flattened out into a single place, we have essentially removed them for the wrapping node as one unit and can proceed with the normalization process on the remaining nodes, fully container in the selection.
+
+### eHanging flatten all "left" parts to the FCoNCC
+
+A similar problem happens in the eHanging side of things.  In this case <span x> is duplicated along with all of it's children to the left of the selection. The copy is placed directly under FCoNCC making it a sibling to what was previously it's containing wrap.  This example also shows <span z> as a fully container node under the selection which would be passed automatically to the 
+```
+	FCoNCC
+	  |
+      ---*b --------
+     /     |         \
+    b   <span x>     ..
+    |     /  \
+<span z> 1]  ...
+
+
+    -------FCoNCC------- 
+   /         |      \   \
+<span z>  <span x>  *b  ...
+            |        |
+           1]      <span x>
+                      |
+                     ...     
+
+```
 ## Detection of the COMMON WRAP
 The COMMON WRAP node is the key to defining our unwrap/normalization insertion points. It's the parent that any new node fragements will be added to and from which our selection will be removed to clean up its formatting. Determining it accurately is essential to the operation of the unwrapp algorithm on the edges of the selection. Once we find the COMMON WRAP, we'll be able to create new node tree fragments for the selected part which are de-void of the formatting we need to remove.  
 
@@ -10,7 +62,7 @@ Note, *if we find the COMMON WRAP and no other wraps below that point apply the 
 Once the COMMON WRAP is defined, we can now create the parts (part0, part1, part2) based on this common ancestor.
 
 ## The three parts
-The 3 parts (part0,part1,part2) include all the leaf nodes under the COMMON WRAP. In order that we can apply the correct treatment to the selection and surrounding leaf nodes the parts are deinfed as : 
+The 3 parts (part0,part1,part2) include all the leaf nodes under the COMMON WRAP. *The 3 parts can each contain >1 leaf node or textnode.  This means each part is actually realized as an array* In order that we can apply the correct treatment to the selection and surrounding leaf nodes the parts are deinfed as : 
   * *part0* - all leaf nodes before (to the left of) the selection that are under the COMMON WRAP
   * *part1* - the actual selection nodes/text
   * *part2* - all leaf nodes after the selection that are in the COMMON WRAP
