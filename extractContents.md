@@ -11,4 +11,4 @@ For a given document and startPos, endPos:
 The algorithm will run in a BFS manner from top to bottom cloning all elements in the selection, accounting for "hanging" (incomplete block-level) selections at start and end of the provided range.
 If passed the delete flag will collect appropriate nodes removing them from the original at the end of execution.
 
-<img src="https://www.dropbox.com/s/3ehjthovhq4gmm3/extract-tree.png?dl=0">
+<img src="https://dl.dropboxusercontent.com/s/3ehjthovhq4gmm3/extract-tree.png?dl=0">
