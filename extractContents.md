@@ -6,7 +6,7 @@ The reimplementation polyfills native [range](https://developer.mozilla.org/en-U
 Since extractContents is used both internally by [execCommand](https://developer.mozilla.org/en/docs/Web/API/Document/execCommand) (think about cut/copy or the steps needed to wrap a segment of a text node in `<b>`) and externally by developer using contenteditable (e.g. [[splitNode]], [[paste]]), many of the native range methods become unusable on DOM that contains custom elements and/or itself sits under a custom element - both of which apply to ir-textarea.
 
 For a given document and startPos, endPos:
-<img src="https://dl.dropboxusercontent.com/s/dg3oswntselo0yd/extract-document.png?dl=0">
+<img src="https://dl.dropboxusercontent.com/s/3ehjthovhq4gmm3/extract-tree.png?dl=0">
 
 The algorithm will run in a BFS manner from top to bottom cloning all elements in the selection, accounting for "hanging" (incomplete block-level) selections at start and end of the provided range.
 If passed the delete flag will collect appropriate nodes removing them from the original at the end of execution.
